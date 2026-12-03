@@ -93,7 +93,7 @@ public class YourGirlFriendMod {
             List<GirlfriendEntity> list = player.serverLevel().getEntitiesOfClass(
                     GirlfriendEntity.class, player.getBoundingBox().inflate(32.0));
             if (!list.isEmpty()) {
-                GeminiBrain.askGirlfriend(player, list.get(0), question);
+               GeminiBrain.askGirlfriend(player, list.get(0), question, false);
             } else {
                 player.sendSystemMessage(Component.literal("§c[YGF] §fРядом нет твоей подруги! Призови её с помощью §dСердца Призыва§f."));
             }
