@@ -200,6 +200,7 @@ new String[]{"Мне так хорошо, когда ты просто гово�
 }
 sendUnique(player, gf, chosenPool, false);
 }
+        }
 private static void sendUnique(ServerPlayer player, GirlfriendEntity gf, String[] pool, boolean isSpontaneous) {
 if (!isSpontaneous) {
 gf.tryGainChatAffection();
