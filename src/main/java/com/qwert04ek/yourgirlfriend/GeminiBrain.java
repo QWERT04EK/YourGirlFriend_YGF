@@ -213,7 +213,7 @@ if (!recent.contains(s)) candidates.add(s);
 if (candidates.isEmpty()) {
 candidates.addAll(Arrays.asList(pool));
 }
-String picked = candidates.get(RNG.nextInt(candidates.size()));
+String picked = String.valueOf(candidates.get(RNG.nextInt(candidates.size())));
 recent.addLast(picked);
 while (recent.size() > 10) recent.removeFirst();
 player.sendSystemMessage(Component.literal("§d[" + gf.getGirlfriendName() + " ♥" + gf.getAffection() + "%]: §f" + picked));
